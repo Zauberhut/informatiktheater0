@@ -200,7 +200,7 @@ namespace informatiktheaterStrip {
          */
         //% blockId=informatiktheater_stripSetPixels
         //% block="%strip|set color of NeoPixel %start|to %color=informatiktheater_namedColor|amount %count"
-        //% block.loc.de="%strip|setze Farbe von Neopixel an der Stelle %start|auf %color=informatiktheater_namedColor|Anzahl folgende %count"
+        //% block.loc.de="%strip|setze Farbe von Neopixel Nummer %start|auf %color=informatiktheater_namedColor|Anzahl folgende %count"
         //% strip.defl=strip
         //% start.defl=0 start.min=0 start.max=1023
         //% count.defl=1 count.min=1 count.max=1024
