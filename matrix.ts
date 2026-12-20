@@ -141,76 +141,6 @@ namespace informatiktheaterMatrix {
         Exclamation
     }
 
-    /** Pre-defined 16x8 pictures for matrices with 8 rows (32x8 and 64x8). */
-    export enum SmallIcon {
-        //% block="hearts"
-        //% block.loc.de="Herzen"
-        Hearts,
-        //% block="smileys"
-        //% block.loc.de="Smileys"
-        Smileys,
-        //% block="sad smileys"
-        //% block.loc.de="Smileys traurig"
-        SadSmileys,
-        //% block="stars"
-        //% block.loc.de="Sterne"
-        Stars,
-        //% block="sun and cloud"
-        //% block.loc.de="Sonne und Wolke"
-        Sun,
-        //% block="moon and stars"
-        //% block.loc.de="Mond und Sterne"
-        Moon,
-        //% block="fir trees"
-        //% block.loc.de="Tannen"
-        Trees,
-        //% block="houses"
-        //% block.loc.de="Häuser"
-        Houses,
-        //% block="arrow right"
-        //% block.loc.de="Pfeil rechts"
-        ArrowRight,
-        //% block="arrow left"
-        //% block.loc.de="Pfeil links"
-        ArrowLeft,
-        //% block="check mark"
-        //% block.loc.de="Haken"
-        Check,
-        //% block="cross"
-        //% block.loc.de="X"
-        Cross,
-        //% block="notes"
-        //% block.loc.de="Noten"
-        Notes,
-        //% block="lightning bolts"
-        //% block.loc.de="Blitze"
-        Lightning,
-        //% block="ghosts"
-        //% block.loc.de="Geister"
-        Ghosts,
-        //% block="rocket"
-        //% block.loc.de="Rakete"
-        Rocket,
-        //% block="cats"
-        //% block.loc.de="Katzen"
-        Cats,
-        //% block="skulls"
-        //% block.loc.de="Totenköpfe"
-        Skulls,
-        //% block="robots"
-        //% block.loc.de="Roboter"
-        Robots,
-        //% block="umbrella in the rain"
-        //% block.loc.de="Regenschirm im Regen"
-        Umbrella,
-        //% block="question marks"
-        //% block.loc.de="Fragezeichen"
-        Questions,
-        //% block="exclamation marks"
-        //% block.loc.de="Ausrufezeichen"
-        Exclamations
-    }
-
     const ICON_SIZE = 16;
     const GLYPH_HEIGHT = 8;
     const SPACE_WIDTH = 3;
@@ -336,87 +266,6 @@ namespace informatiktheaterMatrix {
         [0, 0, 0, 0, 0, 0, 960, 960, 960, 960, 384, 0, 0, 0, 0, 0], // Exclamation
     ];
 
-    const SMALL_ICON_WIDTH = 16;
-    const SMALL_ICON_HEIGHT = 8;
-
-    /** Pre-defined 16x8 icons, pixels in color 1: one number per row (the highest bit is the leftmost pixel). */
-    const smallIcons: number[][] = [
-        [0, 27648, 48640, 65024, 31744, 14336, 4096, 0], // Hearts
-        [14364, 31806, 47709, 65151, 47709, 17442, 31806, 14364], // Smileys
-        [14364, 31806, 47709, 48735, 61047, 54891, 31806, 14364], // SadSmileys
-        [384, 384, 3696, 2016, 960, 2016, 1632, 0], // Stars
-        [6144, 16896, 0, 33024, 33024, 0, 16896, 6144], // Sun
-        [15872, 30720, 61440, 61440, 61440, 61440, 30720, 15872], // Moon
-        [0, 256, 900, 10190, 29599, 65486, 0, 0], // Trees
-        [6144, 15360, 32284, 65342, 127, 0, 0, 0], // Houses
-        [0, 0, 0, 65532, 65532, 0, 0, 0], // ArrowRight
-        [0, 0, 0, 16383, 16383, 0, 0, 0], // ArrowLeft
-        [3, 14, 28, 56, 224, 448, 896, 1536], // Check
-        [57351, 30750, 7800, 1632, 1632, 7800, 30750, 57351], // Cross
-        [15872, 8704, 8704, 8704, 8704, 0, 0, 0], // Notes
-        [3584, 7168, 14336, 32256, 7168, 12288, 24576, 16384], // Lightning
-        [24966, 62415, 37449, 62415, 37449, 62415, 62415, 41610], // Ghosts
-        [3072, 4064, 4092, 7998, 7998, 4092, 2032, 3072], // Rocket
-        [33345, 50787, 65151, 47709, 61047, 65151, 31806, 14364], // Cats
-        [31806, 65151, 37449, 37449, 61047, 31806, 21546, 21546], // Skulls
-        [0, 31806, 65151, 47709, 65151, 33345, 65151, 17442], // Robots
-        [4080, 16380, 32766, 65535, 54998, 0, 0, 0], // Umbrella
-        [15420, 26214, 1542, 3084, 6168, 6168, 0, 0], // Questions
-        [12684, 12684, 12684, 12684, 12684, 0, 0, 0] // Exclamations
-    ];
-
-    /** Pixels in color 2 of the 16x8 icons. */
-    const smallIconColor2: number[][] = [
-        [0, 54, 16479, 127, 62, 28, 8, 0], // Hearts
-        [0, 0, 17442, 0, 0, 14364, 0, 0], // Smileys
-        [0, 0, 17442, 0, 4104, 10260, 0, 0], // SadSmileys
-        [0, 24576, 61824, 24576, 36864, 0, 0, 0], // Stars
-        [0, 6144, 15360, 32256, 32256, 15360, 6144, 0], // Sun
-        [0, 64, 162, 64, 2, 5, 34, 80], // Moon
-        [256, 0, 0, 0, 0, 0, 0, 0], // Trees
-        [0, 0, 0, 0, 32256, 26239, 26215, 26215], // Houses
-        [16, 8, 4, 3, 3, 4, 8, 16], // ArrowRight
-        [2048, 4096, 8192, 49152, 49152, 8192, 4096, 2048], // ArrowLeft
-        [0, 0, 0, 49152, 28672, 14336, 7168, 0], // Check
-        [0, 0, 0, 384, 384, 0, 0, 0], // Cross
-        [0, 0, 0, 0, 0, 26304, 26316, 12], // Notes
-        [14, 28, 56, 126, 28, 48, 96, 64], // Lightning
-        [0, 0, 24966, 0, 0, 0, 0, 0], // Ghosts
-        [0, 0, 0, 192, 192, 0, 0, 0], // Rocket
-        [0, 0, 0, 17442, 0, 0, 0, 0], // Cats
-        [0, 0, 27702, 27702, 0, 0, 0, 0], // Skulls
-        [0, 0, 0, 17442, 0, 0, 0, 0], // Robots
-        [0, 0, 0, 0, 0, 384, 384, 1536], // Umbrella
-        [0, 0, 0, 0, 0, 0, 0, 6168], // Questions
-        [0, 0, 0, 0, 0, 0, 12684, 12684] // Exclamations
-    ];
-
-    /** Pixels in color 3 of the 16x8 icons. */
-    const smallIconColor3: number[][] = [
-        [0, 0, 32, 0, 0, 0, 0, 0], // Hearts
-        [0, 0, 0, 0, 17442, 0, 0, 0], // Smileys
-        [0, 0, 0, 16416, 0, 0, 0, 0], // SadSmileys
-        [0, 0, 0, 6, 15, 6, 9, 0], // Stars
-        [0, 0, 28, 62, 127, 62, 0, 0], // Sun
-        [8, 0, 0, 0, 0, 0, 0, 0], // Moon
-        [0, 0, 0, 0, 0, 0, 8452, 8452], // Trees
-        [0, 0, 0, 0, 0, 6144, 6168, 6168], // Houses
-        [0, 0, 0, 0, 0, 0, 0, 0], // ArrowRight
-        [0, 0, 0, 0, 0, 0, 0, 0], // ArrowLeft
-        [0, 0, 0, 0, 0, 0, 0, 0], // Check
-        [0, 0, 0, 0, 0, 0, 0, 0], // Cross
-        [48, 35, 34, 34, 34, 34, 2, 0], // Notes
-        [0, 128, 0, 0, 0, 0, 32768, 128], // Lightning
-        [0, 0, 0, 0, 24966, 0, 0, 0], // Ghosts
-        [0, 0, 8192, 57344, 57344, 8192, 0, 0], // Rocket
-        [0, 0, 0, 0, 4104, 0, 0, 0], // Cats
-        [0, 0, 0, 0, 4104, 0, 0, 0], // Skulls
-        [4104, 0, 0, 0, 0, 31806, 0, 0], // Robots
-        [0, 0, 0, 0, 1, 16392, 16, 4098], // Umbrella
-        [0, 0, 0, 0, 0, 0, 0, 0], // Questions
-        [0, 0, 0, 0, 0, 0, 0, 0] // Exclamations
-    ];
-
 
 
 
@@ -462,17 +311,17 @@ namespace informatiktheaterMatrix {
      * Creates a LED matrix.
      * @param pin the connector of the matrix, eg: informatiktheaterMatrix.MatrixPin.P2
      * @param size the size of the matrix, eg: informatiktheaterMatrix.MatrixSize.Size16x16
-     * @param extraBattery true if the LEDs have an extra battery, false if the board powers them, eg: false
+     * @param powerSource where the matrix is powered from, eg: informatiktheaterStrip.PowerSource.Internal
      */
     //% blockId=informatiktheater_createMatrix
-    //% block="matrix at pin %pin|with size %size|extra battery %extraBattery"
-    //% block.loc.de="Matrix auf Pin %pin|mit einer Grösse von %size|Zusatzakku %extraBattery"
-    //% extraBattery.shadow=toggleYesNo extraBattery.defl=false
+    //% block="matrix at pin %pin|with size %size|power source %powerSource"
+    //% block.loc.de="Matrix auf Pin %pin|mit einer Grösse von %size|Spannungsquelle %powerSource"
+    //% powerSource.defl=informatiktheaterStrip.PowerSource.Internal
     //% blockSetVariable=matrix
     //% parts="neopixel"
     //% group="Setup" weight=110
     //% help=github:informatiktheater/docs/matrix
-    export function createMatrix(pin: MatrixPin, size: MatrixSize, extraBattery: boolean): Matrix {
+    export function createMatrix(pin: MatrixPin, size: MatrixSize, powerSource: informatiktheaterStrip.PowerSource): Matrix {
         let width = 16;
         let height = 16;
         switch (size) {
@@ -482,7 +331,7 @@ namespace informatiktheaterMatrix {
             case MatrixSize.Size20x20: width = 20; height = 20; break;
         }
         const matrix = new Matrix();
-        matrix.strip = informatiktheaterStrip.createStrip(pin as number as informatiktheaterStrip.StripPin, width * height, extraBattery);
+        matrix.strip = informatiktheaterStrip.createStrip(pin as number as informatiktheaterStrip.StripPin, width * height, powerSource);
         matrix.width = width;
         matrix.height = height;
         return matrix;
@@ -758,32 +607,6 @@ namespace informatiktheaterMatrix {
 
 
 
-        }
-
-        /**
-         * Shows a pre-defined 16x8 picture in three colors. It needs a matrix with 8 rows (32x8 or 64x8)
-         * and is ignored by other matrices. Several pictures can be shown next to each other.
-         * @param icon the picture, eg: informatiktheaterMatrix.SmallIcon.Hearts
-         * @param xOffset column of the left edge of the picture, eg: 0
-         * @param color1 the first color, eg: informatiktheaterStrip.NamedColor.Red
-         * @param color2 the second color, eg: informatiktheaterStrip.NamedColor.Yellow
-         * @param color3 the third color, eg: informatiktheaterStrip.NamedColor.Green
-         */
-        //% blockId=informatiktheater_matrixDrawSmallIcon3
-        //% block="%matrix icon 32x8: %icon|x: %xOffset|color 1: %color1|color 2: %color2|color 3: %color3"
-        //% block.loc.de="%matrix Icon 32x8: %icon|x: %xOffset|Farbe 1: %color1|Farbe 2: %color2|Farbe 3: %color3"
-        //% xOffset.defl=0 xOffset.min=0 xOffset.max=48
-        //% color1.shadow=informatiktheater_namedColor
-        //% color2.shadow=informatiktheater_namedColor
-        //% color3.shadow=informatiktheater_namedColor
-        //% group="Features"
-        //% help=github:informatiktheater/docs/matrix
-        drawSmallIcon3(icon: SmallIcon, xOffset: number, color1: number, color2: number, color3: number): void {
-            if (this.height != SMALL_ICON_HEIGHT) return;
-            this.drawBitmap(smallIcons[icon], xOffset, SMALL_ICON_WIDTH, SMALL_ICON_HEIGHT, color1, ICON_FIRST_BIT);
-            this.drawBitmap(smallIconColor2[icon], xOffset, SMALL_ICON_WIDTH, SMALL_ICON_HEIGHT, color2, ICON_FIRST_BIT);
-            this.drawBitmap(smallIconColor3[icon], xOffset, SMALL_ICON_WIDTH, SMALL_ICON_HEIGHT, color3, ICON_FIRST_BIT);
-            this.strip.show();
         }
 
 
