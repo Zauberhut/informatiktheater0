@@ -5,13 +5,13 @@ Blocks for LED matrices made of NeoPixels. The origin (0, 0) is the top left cor
 ## Create matrix
 
 ```sig
-informatiktheaterMatrix.createMatrix(informatiktheaterMatrix.MatrixPin.P1, informatiktheaterMatrix.MatrixSize.Size16x16, informatiktheaterStrip.PowerSource.Internal)
+informatiktheaterMatrix.createMatrix(informatiktheaterMatrix.MatrixPin.P1, informatiktheaterMatrix.MatrixSize.Size16x16, false)
 ```
 
-Creates a matrix on a connector of the board. The sizes 16x16, 32x8, 64x8, 8x8 and the 20x20 net are supported. See [strip](/docs/strip) for the power source.
+Creates a matrix on a connector of the board. The sizes 16x16, 32x8, 64x8, 8x8 and the 20x20 net are supported. See [strip](/docs/strip) for the extra battery.
 
 ```typescript
-let matrix = informatiktheaterMatrix.createMatrix(informatiktheaterMatrix.MatrixPin.P1, informatiktheaterMatrix.MatrixSize.Size16x16, informatiktheaterStrip.PowerSource.Internal)
+let matrix = informatiktheaterMatrix.createMatrix(informatiktheaterMatrix.MatrixPin.P1, informatiktheaterMatrix.MatrixSize.Size16x16, false)
 ```
 
 ## Show
@@ -69,6 +69,33 @@ matrix.drawIcon(informatiktheaterMatrix.Icon.BigHeart, informatiktheaterStrip.na
 ```
 
 Shows a pre-defined picture. This works with 16x16 matrices only.
+
+## Show icon in three colors
+
+```sig
+matrix.drawIcon3(informatiktheaterMatrix.Icon.Rocket, informatiktheaterStrip.namedColor(informatiktheaterStrip.NamedColor.White), informatiktheaterStrip.namedColor(informatiktheaterStrip.NamedColor.Blue), informatiktheaterStrip.namedColor(informatiktheaterStrip.NamedColor.Red))
+```
+
+Shows a pre-defined 16x16 picture in three colors. Each part of the picture has its own color. This works with 16x16 matrices only.
+
+## Show icon 32x8
+
+```sig
+matrix.drawSmallIcon3(informatiktheaterMatrix.SmallIcon.Hearts, 0, informatiktheaterStrip.namedColor(informatiktheaterStrip.NamedColor.Red), informatiktheaterStrip.namedColor(informatiktheaterStrip.NamedColor.Yellow), informatiktheaterStrip.namedColor(informatiktheaterStrip.NamedColor.Green))
+```
+
+Shows a pre-defined picture of 16 columns and 8 rows in three colors. It works on matrices with 8 rows (32x8 and 64x8). With **x** you choose the column of the left edge of the picture. A 32x8 matrix has room for two pictures: one at x = 0 and one at x = 16. The matrix is not cleared before. Each part of a picture has its own color, for example the face, the eyes and the cheeks of a smiley.
+
+The pictures are: hearts, smileys, sad smileys, stars, sun and cloud, moon and stars, fir trees, houses, arrow right, arrow left, check mark, cross, notes, lightning bolts, ghosts (three), rocket, cats, skulls, robots, umbrella in the rain, question marks and exclamation marks.
+
+```typescript
+// Two pictures next to each other on a 32x8 matrix.
+let red = informatiktheaterStrip.namedColor(informatiktheaterStrip.NamedColor.Red)
+let yellow = informatiktheaterStrip.namedColor(informatiktheaterStrip.NamedColor.Yellow)
+let green = informatiktheaterStrip.namedColor(informatiktheaterStrip.NamedColor.Green)
+matrix.drawSmallIcon3(informatiktheaterMatrix.SmallIcon.Ghosts, 0, red, yellow, green)
+matrix.drawSmallIcon3(informatiktheaterMatrix.SmallIcon.Notes, 16, red, yellow, green)
+```
 
 ## Pixel pictures
 
